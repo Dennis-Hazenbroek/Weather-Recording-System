@@ -1,0 +1,17 @@
+test_android_tls (test_release.ReleaseTests.test_android_tls) ... ok
+test_build_spec (test_release.ReleaseTests.test_build_spec) ... ok
+test_corrupt_json_not_overwritten (test_release.ReleaseTests.test_corrupt_json_not_overwritten) ... ok
+test_desktop_tls (test_release.ReleaseTests.test_desktop_tls) ... ok
+test_json_roundtrip (test_release.ReleaseTests.test_json_roundtrip) ... ok
+test_no_unverified_ssl_context (test_release.ReleaseTests.test_no_unverified_ssl_context) ... ok
+test_popup_wrapping_patch_present (test_release.ReleaseTests.test_popup_wrapping_patch_present) ... ok
+test_sample_data (test_release.ReleaseTests.test_sample_data) ... ok
+test_source_syntax_and_shebang (test_release.ReleaseTests.test_source_syntax_and_shebang) ... ok
+test_wrong_json_type_rejected (test_release.ReleaseTests.test_wrong_json_type_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.103s
+
+OK
+
+Additional check: bash -n install.sh — PASS
