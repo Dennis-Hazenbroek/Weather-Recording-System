@@ -1,0 +1,39 @@
+# Private application data, reports, backups and exports
+/data/
+*.csv
+weather_backup_*.zip
+weather_report_*.html
+# Local virtual environments and Python caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+# Android build output, SDK, signing files and debug logs
+.buildozer/
+bin/
+dist/
+build/
+*.apk
+*.aab
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+local.properties
+.gradle/
+*.log
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.bak
+*.orig
+*.swp
+*~
+.idea/
+.vscode/
+.DS_Store
